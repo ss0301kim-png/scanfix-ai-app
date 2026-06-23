@@ -1,0 +1,25 @@
+name: scanfix_ai
+description: "AI-powered repair guides for broken household items."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.2.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  google_generative_ai: ^0.4.3
+  image_picker: ^1.0.7
+  shared_preferences: ^2.2.2
+  in_app_purchase: ^3.1.11
+  provider: ^6.1.1
+  cupertino_icons: ^1.0.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.1
+
+flutter:
+  uses-material-design: true
