@@ -1,4 +1,3 @@
-import 'dart:io';
 import 'package:flutter/material.dart';
 import 'package:image_picker/image_picker.dart';
 import 'package:provider/provider.dart';
@@ -43,7 +42,7 @@ class _CameraScreenState extends State<CameraScreen> {
     } catch (e) {
       if (!mounted) return;
       ScaffoldMessenger.of(context).showSnackBar(
-        SnackBar(content: Text('Failed to pick image: \$e')),
+        SnackBar(content: Text('Failed to pick image: $e')),
       );
     }
   }
@@ -81,7 +80,7 @@ class _CameraScreenState extends State<CameraScreen> {
               const SizedBox(height: 48),
               if (!purchase.isPremium) ...[
                 Text(
-                  'Free Scans Used: \${storage.freeScansCount}/3',
+                  'Free Scans Used: ${storage.freeScansCount}/3',
                   style: const TextStyle(fontWeight: FontWeight.bold),
                 ),
                 const SizedBox(height: 16),

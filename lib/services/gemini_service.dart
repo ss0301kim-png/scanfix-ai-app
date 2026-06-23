@@ -57,7 +57,7 @@ Do not include markdown blocks, just the JSON.
         materials: List<String>.from(data['materials'] ?? []),
       );
     } catch (e) {
-      throw Exception('Failed to parse AI response: \$e');
+      throw Exception('Failed to parse AI response: $e');
     }
   }
 }

@@ -18,7 +18,7 @@ class PaywallScreen extends StatelessWidget {
       body: Container(
         decoration: BoxDecoration(
           gradient: LinearGradient(
-            colors: [Colors.black, Colors.amber.shade900.withOpacity(0.4)],
+            colors: [Colors.black, Colors.amber.shade900.withAlpha(102)],
             begin: Alignment.topCenter,
             end: Alignment.bottomCenter,
           ),
@@ -58,7 +58,7 @@ class PaywallScreen extends StatelessWidget {
                     child: FilledButton(
                       style: FilledButton.styleFrom(backgroundColor: Colors.amber, foregroundColor: Colors.black),
                       onPressed: () => purchase.buyPremium(purchase.products.first),
-                      child: Text('Subscribe \${purchase.products.first.price} / month', style: const TextStyle(fontSize: 18, fontWeight: FontWeight.bold)),
+                      child: Text('Subscribe ${purchase.products.first.price} / month', style: const TextStyle(fontSize: 18, fontWeight: FontWeight.bold)),
                     ),
                   )
                 else

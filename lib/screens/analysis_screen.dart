@@ -174,7 +174,7 @@ class _AnalysisScreenState extends State<AnalysisScreen> {
                                         radius: 14,
                                         backgroundColor: Colors.amber,
                                         foregroundColor: Colors.black,
-                                        child: Text('\${e.key + 1}', style: const TextStyle(fontSize: 14, fontWeight: FontWeight.bold)),
+                                        child: Text('${e.key + 1}', style: const TextStyle(fontSize: 14, fontWeight: FontWeight.bold)),
                                       ),
                                       const SizedBox(width: 12),
                                       Expanded(
